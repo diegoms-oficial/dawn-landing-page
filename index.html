@@ -4,21 +4,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/sections.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+
     <title>Dawn.in | Creative Design Agency</title>
 </head>
 
 <body>
-    <section>
-            <p>Creative design agency</p>
+    <section class="hero">
 
-            <h1>Where Creativity Meets Dawn</h1>
+        <div class="container">
+            <div class="bg-vectors">
+                <!-- Grain Filter -->
+                <svg display="none" width="0" height="0" style="position: absolute;">
+                    <defs>
+                        <filter id="grain-filter">
+                            <feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" stitchTiles="stitch"
+                                result="noise" />
+                            <feColorMatrix type="saturate" values="0" in="noise" result="gray-noise" />
+                            <feComposite in="SourceGraphic" in2="gray-noise" operator="in" />
+                        </filter>
+                    </defs>
+                </svg>
 
-            <p>Envisioning a realm where the alchemy of thought transmutes into the gold of reality, where we sculpt dreams into digital monuments of inspiration.</p>
+                <svg class="bg-vectors__left grain-filter-svg" width="968" height="605" viewBox="0 0 968 605"
+                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M962.5 537.921C1004 692.42 801.5 562.573 272.958 316.284C-255.584 69.9951 -70.8997 90.6073 -39.9914 24.2774C-9.08311 -42.0525 238.274 45.244 384.887 76.0823C531.5 106.921 921 383.421 962.5 537.921Z"
+                        fill="url(#paint0_linear_1_20)" />
+                    <defs>
+                        <linearGradient id="paint0_linear_1_20" x1="484" y1="-65.5794" x2="310.5" y2="253.921"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FF73E6" />
+                            <stop offset="0.0001" stop-color="#A377FF" stop-opacity="0.995" />
+                            <stop offset="1" stop-color="#1D004D" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+                </svg>
 
-            <div>
-                <a href="#">Explore More</a>
-                <a href="#">Contact Us</a>
+                <svg class="bg-vectors__right grain-filter-svg" width="964" height="380" viewBox="0 0 964 380"
+                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M975.468 279.807C959.716 351.269 711.027 439.265 549.488 321.591C387.949 203.917 -15.3033 102.567 0.448627 31.1051C16.2006 -40.3572 294.449 29.105 606.531 62.8034C918.613 96.5019 991.22 208.344 975.468 279.807Z"
+                        fill="url(#paint0_linear_1_19)" />
+                    <defs>
+                        <linearGradient id="paint0_linear_1_19" x1="672.484" y1="-97.0145" x2="572.578" y2="252.559"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FF31DA" />
+                            <stop offset="1" stop-color="#570048" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+                </svg>
             </div>
+
+            <p class="eyebrow">Creative design agency</p>
+
+            <h1 id="hero__title">Where <span>
+                    <svg class="star-svg" width="52" height="52" viewBox="0 0 52 52" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M25.3062 0.61636C25.4037 -0.205453 26.5963 -0.205453 26.6939 0.61636L27.5119 7.51063C28.5682 16.413 35.587 23.4318 44.4893 24.4881L51.3836 25.3062C52.2055 25.4037 52.2055 26.5963 51.3836 26.6939L44.4893 27.5119C35.587 28.5682 28.5682 35.587 27.5119 44.4893L26.6939 51.3836C26.5963 52.2055 25.4037 52.2055 25.3062 51.3836L24.4881 44.4893C23.4318 35.587 16.413 28.5682 7.51063 27.5119L0.61636 26.6939C-0.205453 26.5963 -0.205453 25.4037 0.61636 25.3062L7.51063 24.4881C16.413 23.4318 23.4318 16.413 24.4881 7.51063L25.3062 0.61636Z"
+                            fill="white" />
+                    </svg>
+                    Creativity
+                    <svg class="flower-svg" width="53" height="49" viewBox="0 0 53 49" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M25.8775 11.0713C28.9905 -9.92789 53.1638 2.85484 37.7142 17.2251C57.3785 9.49059 58.4424 36.7533 38.2528 30.5549C54.9454 43.7298 31.8358 58.2101 27.0959 37.6413C23.983 58.6407 -0.1007 45.9993 15.2592 31.4877C-4.45671 39.4532 -5.52049 12.1903 14.7206 18.1577C-2.02364 5.2138 21.1375 -9.49732 25.8775 11.0713ZM24.8019 21.86C26.2143 20.9629 28.2026 21.2851 29.0994 22.6969C29.9961 24.1088 29.5323 26.1868 28.1199 27.0839C26.7077 27.9809 24.7707 27.4278 23.8739 26.0159C22.9772 24.6041 23.3897 22.7569 24.8019 21.86Z"
+                            fill-rule="evenodd" clip-rule="evenodd" fill="white" />
+                    </svg>
+                    <svg class="underline-svg" width="509" height="16" viewBox="0 0 509 16" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M508.549 15.2781C479.328 13.7115 450.114 12.0217 420.906 10.6204C403.046 9.77264 385.168 9.25327 367.308 8.78981C350.892 8.3626 334.472 8.01749 318.058 7.94722C291.439 7.83758 264.784 7.60253 238.241 8.07334C167.146 9.31215 96.1177 10.8976 25.0559 12.3166C19.9037 12.4246 14.4707 13.0117 9.67191 12.082C6.073 11.3812 1.76 8.92667 0.497594 6.69058C-1.46362 3.20931 2.65349 1.78313 7.9292 1.75032C37.9266 1.51957 67.929 1.19305 97.9461 0.990804C153.918 0.601802 209.874 0.102147 265.872 0.00279918C290.628 -0.0423479 315.483 0.45305 340.273 1.3567C348.656 1.66892 357.038 2.00852 365.444 2.29451C372.661 2.5442 380.062 4.51926 387.018 4.08248C397.389 3.43075 407.232 6.64843 417.045 6.07662C430.229 5.31494 442.688 8.1376 455.518 8.81173C469.005 9.50741 482.512 10.259 495.983 11.2557C500.368 11.5869 504.665 12.7505 509.003 13.5458C508.866 14.1148 508.728 14.6976 508.591 15.2804L508.549 15.2781Z"
+                            fill="#9A6AFF" />
+                    </svg>
+                </span> Meets Dawn</h1>
+
+            <p class="hero__description">Envisioning a realm where the alchemy of thought transmutes into the gold of
+                reality, where we sculpt dreams
+                into digital monuments of inspiration.</p>
+
+            <div class="hero-actions">
+                    <a class="btn btn-primary" href="#">
+                        Explore More
+                    </a>
+                    <a class="btn btn-secondary" href="#">
+                        Contact Us
+                    </a>
+                </div>
+        </div>
     </section>
 </body>
 
