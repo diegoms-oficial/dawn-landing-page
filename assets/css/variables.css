@@ -1,0 +1,29 @@
+:root {
+  /* Main colors */
+  --color-primary: #9a6aff;
+  --color-primary-hover: #7434ff;
+  --color-secondary: #ffffff;
+
+  /* Neutral colors and surfaces */
+  --color-bg: #000000;
+  --color-surface: #c4cad4;
+  --color-text: #f8fafc;
+  --color-text-muted: #b5b5b5;
+  --color-border: #e2e8f0;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'CabinetGrotesk', sans-serif;
+  --font-size-sm: .8rem;       /* 12px */
+  --font-size-base: 1rem;      /* 16px */
+  --font-size-xxl: 6rem;      /* 40px */
+
+  /* Spacing and Layout */
+  --container-max: 1200px;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-section: 5rem;
+
+  /* Borders and Shadows */
+  --radius-md: 8px;
+}
