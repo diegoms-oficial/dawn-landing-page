@@ -38,6 +38,7 @@
     margin-bottom: var(--spacing-md);
 
     span {
+        display: inline-block;
         position: relative;
         color: var(--color-surface);
     }
