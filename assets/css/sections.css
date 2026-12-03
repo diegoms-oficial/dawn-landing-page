@@ -24,10 +24,6 @@
     }
 }
 
-.eyebrow {
-    color: transparent;
-}
-
 #hero__title {
     font-family: var(--font-display);
     font-size: var(--font-size-xxl);

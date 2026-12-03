@@ -51,3 +51,7 @@ a {
 .grain-filter-svg {
     filter: url(#grain-filter) ;
 }
+
+.eyebrow {
+    color: transparent;
+}
