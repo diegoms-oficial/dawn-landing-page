@@ -17,6 +17,7 @@
   --font-size-sm: .8rem;       /* 12px */
   --font-size-base: 1rem;      /* 16px */
   --font-size-md: 1.2rem;
+  --font-size-xl: 4rem;
   --font-size-xxl: 6rem;      /* 40px */
 
   /* Spacing and Layout */
@@ -24,6 +25,7 @@
   --spacing-md: 1rem;
   --spacing-lg: 2rem;
   --spacing-section: 5rem;
+  --text-width-max: 650px;
 
   /* Borders and Shadows */
   --radius-md: 8px;

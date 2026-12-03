@@ -1,7 +1,10 @@
+.section {
+    padding: var(--spacing-section) 0;
+}
+
 /* HERO SECTION */
 .hero {
     position: relative;
-    padding: var(--spacing-section) 0;
     text-align: center;
     /* min-height: 100vh; */
 }
@@ -89,4 +92,89 @@
     border-block: 1px solid var(--color-text-muted);
     color: var(--color-text-muted);
     font-size: var(--font-size-md);
+}
+
+
+/* SERVICES SECTION */
+.section__header {
+    text-align: center;
+    max-width: var(--text-width-max);
+    margin-inline: auto;
+}
+
+#services__title {
+    font-family: var(--font-display);
+    font-size: var(--font-size-xl);
+    font-weight: 500;
+    max-width: 800px;
+    margin-inline: auto;
+    margin-block: 0;
+    line-height: 1.2;
+    margin-bottom: var(--spacing-md);
+
+    span {
+        position: relative;
+        color: var(--color-surface);
+    }
+
+    .underline-svg {
+        width: 260px;
+        left: 4px;
+        bottom: -6px;
+        position: absolute;
+    }
+}
+
+.section__description {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: var(--font-size-md);
+    max-width: 650px;
+    margin-inline: auto;
+    color: var(--color-text);
+}
+
+.services__list {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: var(--spacing-section);
+    row-gap: var(--spacing-lg);
+
+    li {
+        padding-block: 12px;
+        background-color: var(--color-secondary);
+        color: var(--color-bg);
+        border-radius: 50px;
+        flex: 1 0 250px;
+        text-align: center;
+        font-family: var(--font-display);
+        font-size: var(--font-size-md);
+    }
+
+    li:nth-child(odd):nth-child(-n+4), li:nth-child(even):nth-last-child(-n + 4) {
+        background-color: var(--color-primary);
+        color: var(--color-secondary);
+    }
+
+    li:nth-child(1) {
+        transform: rotate(-4.74deg);
+    }
+    li:nth-child(2) {
+        transform: rotate(4.74deg);
+    }
+    li:nth-child(3) {
+        transform: rotate(-11.54deg);
+    }
+    li:nth-child(4) {
+        transform: rotate(11.54deg);
+    }
+    li:nth-child(6) {
+        transform: rotate(-1.4deg);
+    }
+    li:nth-child(7) {
+        transform: rotate(4.01deg);
+    }
+    li:nth-child(8) {
+        transform: rotate(-3.98deg);
+    }
 }
